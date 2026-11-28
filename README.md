@@ -1,2 +1,1 @@
-🌱 Currently learning
-#python #c #c++ #csharp #bash
+🌱 The end is near
